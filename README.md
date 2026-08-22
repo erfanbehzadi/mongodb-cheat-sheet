@@ -1,4 +1,3 @@
-# mongodb-cheat-sheet
 # MongoDB Cheat Sheet
 
 ## MongoDB Cheat Sheet
