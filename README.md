@@ -1,6 +1,8 @@
 # MongoDB Cheat Sheet
 
-## MongoDB Cheat Sheet
+A quick reference for MongoDB database operations, collections, queries, indexes, aggregation, backup, replication, and administration.
+
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
  
 ### Database Operations
 
